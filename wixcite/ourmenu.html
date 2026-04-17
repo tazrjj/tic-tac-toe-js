@@ -10,17 +10,24 @@
     <link rel="stylesheet" href="./style.css" />
   </head>
 <body>
-	<header>
-		<a href="./index.html"><img src="bread.png" alt="bread" style="width: 3.2rem;" class="header_img"></a>
-		<nav>
-			<ol>
-				<li><a href="./index.html">Our Story</a></li>
-				<li><a href="./ourmenu.html" style="text-decoration: underline;">Our Menu</a></li>
-				<li><a href="./visitus.html">Visit Us</a></li>
-			</ol>
-			<img src="burger.png" alt="burg" style="width: 35px;" class="modal">
-		</nav>
-	</header>
+    <header>
+      <a href="./index.html"><img src="bread.png" alt="bread" class="header_img" style="width: 3.2rem"/></a>
+      <nav>
+        <input type="checkbox" id="burger-toggle" class="burger-check">
+
+        <ol>
+          <li><a href="./index.html" class="This_active" >Our Story</a></li>
+          <li><a href="./ourmenu.html" style="text-decoration: underline;">Our Menu</a></li>
+          <li><a href="./visitus.html">Visit Us</a></li>
+          <li><a href="./Other.html">Other</a></li>
+          <li><a href="./logout.html">Meet the Bakers</a></li>
+        </ol>
+
+        <label for="burger-toggle" class="modal">
+          <img src="burger.png" alt="burg" style="width: 35px" />
+        </label>
+      </nav>
+    </header>
 	<div class="main__head">
 		<h1>Our Dayli Menu</h1> <br>
 		<p>Everything is crafted her in our kitchen from scratch, using <br>
