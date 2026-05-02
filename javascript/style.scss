@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background: #1F1F28;
+}
+.game{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  .tab{
+    width: 13rem;
+    height: 13rem;
+    border: 3px solid purple;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:10rem;
+    color: orangered;
+  }
+  #tab1,#tab2,#tab3{
+    border-top: solid transparent;
+  }
+  #tab1,#tab4,#tab7{
+    border-left: solid transparent;
+  }
+  #tab7,#tab8,#tab9{
+    border-bottom: solid transparent;
+  }
+  #tab3,#tab6,#tab9{
+    border-right: solid transparent;
+  }
+}
+
+.list{
+  border-left: 1px solid purple;
+  padding: 10px;
+  width: 17rem;
+  height: 24rem;
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  text-decoration: underline;
+  color: gold;
+  gap: 30px;
+  }

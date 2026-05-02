@@ -4,9 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
+    <div class="game">
+      <div class="tab" onclick="tab(0)" id="tab1"></div>
+      <div class="tab" onclick="tab(1)" id="tab2"></div>
+      <div class="tab" onclick="tab(2)" id="tab3"></div>
+      <div class="tab" onclick="tab(3)" id="tab4"></div>
+      <div class="tab" onclick="tab(4)" id="tab5"></div>
+      <div class="tab" onclick="tab(5)" id="tab6"></div>
+      <div class="tab" onclick="tab(6)" id="tab7"></div>
+      <div class="tab" onclick="tab(7)" id="tab8"></div>
+      <div class="tab" onclick="tab(8)" id="tab9"></div>
+    </div>
+    <div class="list">
+      <h3><i>TOP RATING.</i></h3>
+      <div class="play">
+        <strong><i>Player: X - <span id="player-score">0</span></i></strong>
+      </div>
+      <div class="ai">
+        <strong><i>AI: O - <span id="ai-score">0</span></i></strong>
+      </div>
+    </div>
     <script src="./main.js"></script>
-    
   </body>
 </html>
